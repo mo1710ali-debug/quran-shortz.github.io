@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quran Shortz</title>
+<meta name="description" content="Quran Shortz - a tool for preparing and publishing short Quran recitation videos.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #0b1120; color: #dbe3f0;
+    display: flex; flex-direction: column;
+  }
+  main { flex: 1; max-width: 720px; margin: 0 auto; padding: 64px 24px; width: 100%; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; color: #fff; }
+  .tagline { color: #8fa3c0; margin: 0 0 40px; }
+  h2 { font-size: 1.05rem; margin: 32px 0 8px; color: #fff; }
+  p, li { color: #b9c6d9; }
+  ul { padding-left: 20px; }
+  footer {
+    border-top: 1px solid #1c2740; padding: 20px 24px;
+    font-size: .875rem; color: #7e8ea8; text-align: center;
+  }
+  footer a { color: #8fa3c0; }
+  a { color: #6ea8fe; }
+  .card { background: #111a2e; border: 1px solid #1c2740; border-radius: 12px; padding: 20px 24px; margin-top: 24px; }
+  .card h2 { margin-top: 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Quran Shortz</h1>
+  <p class="tagline">Preparing and publishing short Quran recitation videos.</p>
+
+  <p><strong>Quran Shortz</strong> is a personal content tool built by Mohamed Ali. It helps prepare vertical short-form videos of Quran recitation and upload them to a YouTube channel that the operator controls, using the YouTube Data API.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Renders short vertical video files with Quran recitation, translation and captions.</li>
+    <li>Uploads the finished video to the operator's own YouTube channel, with the title, description, tags and schedule configured by the operator.</li>
+    <li>Displays which channel is connected and keeps a local record of past uploads.</li>
+  </ul>
+
+  <h2>Who it is for</h2>
+  <p>The app is operated by Mohamed Ali for a single channel. It runs locally on the operator's own computer, access is not offered as a public service, and no other users' accounts are connected. The videos and the tool are intended for a general/adult audience and are <strong>not made for kids</strong> (not directed to children). The tool requires a Google Account and is used only by the adult operator.</p>
+
+  <h2>Permissions</h2>
+  <p>The app requests one Google permission only: <code>youtube.upload</code>, used to upload a video to the connected channel. No email, profile, Drive, Gmail or calendar access is requested, and data is never sent to a server operated by us.</p>
+
+  <div class="card">
+    <h2>YouTube API Services</h2>
+    <p>This application uses <strong>YouTube API Services</strong>. By using it you agree to be bound by the
+    <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>.
+    Google's handling of data is described in the
+    <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+    <p>Authorisation can be revoked at any time from the
+    <a href="https://security.google.com/settings/security/permissions" rel="noopener">Google security settings page</a>.</p>
+  </div>
+
+  <h2>Legal</h2>
+  <p><a href="./privacy.html">Privacy Policy</a> &middot; <a href="./terms.html">Terms of Service</a></p>
+
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:mo1710ali@gmail.com">mo1710ali@gmail.com</a></p>
+</main>
+<footer>
+  &copy; <span id="year">2026</span> Mohamed Ali. All rights reserved.
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Quran Shortz</title>
+<meta name="description" content="How Quran Shortz collects, uses, stores and deletes data, including data received from Google and YouTube API Services.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #0b1120; color: #b9c6d9;
+    display: flex; flex-direction: column;
+  }
+  main { flex: 1; max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; width: 100%; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 6px; color: #fff; }
+  .updated { color: #7e8ea8; font-size: .875rem; margin: 0 0 40px; }
+  h2 { font-size: 1.1rem; margin: 36px 0 10px; color: #fff; }
+  h3 { font-size: .95rem; margin: 22px 0 6px; color: #e6edf8; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: .9375rem; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid #1c2740; vertical-align: top; }
+  th { color: #fff; font-weight: 600; }
+  a { color: #6ea8fe; }
+  code { background: #16203a; padding: 1px 5px; border-radius: 4px; font-size: .875em; }
+  .callout { background: #111a2e; border: 1px solid #1c2740; border-left: 3px solid #6ea8fe; border-radius: 8px; padding: 16px 20px; margin: 20px 0; }
+  footer { border-top: 1px solid #1c2740; padding: 20px 24px; font-size: .875rem; color: #7e8ea8; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 6 December 2026</p>
+
+  <p>This Privacy Policy explains how <strong>Quran Shortz</strong> ("the App", "we", "us") collects, uses, stores, shares and deletes information when you use it. The App is operated by Mohamed Ali, contactable at <a href="mailto:mo1710ali@gmail.com">mo1710ali@gmail.com</a>.</p>
+
+  <h2>1. Scope</h2>
+  <p>Quran Shortz is a locally installed content-preparation tool. It renders short vertical videos of Quran recitation and uploads the finished video files to a YouTube channel that the operator controls, using YouTube API Services. The App runs on the operator's own computer; it does not operate a server, does not accept registrations, and is not offered as a public online service.</p>
+  <p>The App connects to a Google Account only after the operator explicitly grants permission on Google's OAuth consent screen.</p>
+
+  <h2>2. Information the App handles</h2>
+
+  <h3>2.1 Authorisation data from Google Sign-In</h3>
+  <table>
+    <tr><th>Data</th><th>Why it is used</th></tr>
+    <tr><td>Google OAuth access token</td><td>Short-lived credential sent with each YouTube API request so you do not have to sign in again.</td></tr>
+    <tr><td>Google OAuth refresh token</td><td>Lets the App obtain a new access token when the previous one expires, so scheduled uploads can run unattended.</td></tr>
+    <tr><td>Token expiry timestamps</td><td>To refresh tokens before they expire and to show connection status.</td></tr>
+  </table>
+  <p>The App requests a single scope, <code>https://www.googleapis.com/auth/youtube.upload</code>. It does <strong>not</strong> request access to your email address, name, profile picture, contacts, Drive files, Gmail, calendar or any other Google service. No Google password is ever seen by or stored in the App.</p>
+
+  <h3>2.2 YouTube data</h3>
+  <table>
+    <tr><th>Data</th><th>Why it is used</th></tr>
+    <tr><td>Channel name and channel identifier</td><td>Read once when you connect, so the App can display which channel is connected.</td></tr>
+    <tr><td>Video file you choose to publish</td><td>Uploaded to your channel through the YouTube Data API.</td></tr>
+    <tr><td>Video metadata you enter (title, description, tags, category, privacy status, scheduled publish time)</td><td>Sent with the upload so the video appears as you configured it.</td></tr>
+    <tr><td>Upload result (video identifier, upload status, error messages)</td><td>Recorded locally so you can see what was published and avoid uploading the same video twice.</td></tr>
+  </table>
+
+  <h3>2.3 Local files created by the App</h3>
+  <p>The App writes its own working files to its data folder on the operator's computer: rendered video and thumbnail files, project settings, a record of past uploads, cached recitation text and translations, cached background images, downloaded fonts, and the OAuth credential files described above. These files exist only on that computer.</p>
+
+  <h3>2.4 Information the App does not collect</h3>
+  <p>The App does not collect your email address, name, profile picture, phone number, postal address, contacts, calendar, precise location, health data, biometric data, or payment details. It does not collect analytics, advertising identifiers, or usage telemetry, and it does not read any YouTube channel other than the one you connect.</p>
+  <p>No data is transmitted to any server operated by us, because we do not operate one.</p>
+
+  <h2>3. How the information is used</h2>
+  <ul>
+    <li>To authorise the App against your own Google Account and keep that connection working.</li>
+    <li>To upload the videos you create to your own YouTube channel, with the metadata and schedule you set.</li>
+    <li>To show upload history, results and error messages inside the App.</li>
+    <li>To diagnose faults and keep the local installation working correctly.</li>
+  </ul>
+  <p>The information is not used for advertising, profiling, or automated decision-making, and it is never sold or rented.</p>
+
+  <h2>4. Google and YouTube API Services</h2>
+  <p><strong>The App uses YouTube API Services.</strong> By using the App you agree to be bound by the <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>.</p>
+  <p>Google's collection and processing of data is governed by the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>, available at <a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a>.</p>
+  <p>You can revoke the App's access to your Google Account at any time from the <a href="https://security.google.com/settings/security/permissions" rel="noopener">Google security settings page</a>. Revoking access stops all further API calls immediately, and the App deletes the stored tokens the next time it starts.</p>
+
+  <h2>5. Limited Use disclosure</h2>
+  <p>Quran Shortz's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  <p>Specifically, data obtained through Google APIs is used only to provide the single user-facing feature described in this policy: uploading a video you have prepared to the YouTube channel you connected. It is not transferred to third parties, is never used for advertising, and is never sold. No human reads this data, and the App does not use it to train machine-learning models.</p>
+
+  <h2>6. Storage and retention</h2>
+  <ul>
+    <li><strong>Tokens</strong> are stored in a local file (<code>data/youtube_token.json</code>) inside the App's own folder on the operator's computer. The file is readable only by the operating-system user account that installed the App.</li>
+    <li><strong>Upload records and settings</strong> are stored in local JSON files in the same folder and are kept for as long as the App is installed, so that duplicate uploads are avoided and your configuration is remembered.</li>
+    <li><strong>Rendered media</strong> (video, thumbnails, cached audio and images) stays in the local data folder until you delete it.</li>
+    <li><strong>Error messages</strong> are shown in the App interface and are not kept once the App is closed.</li>
+    <li><strong>YouTube API data</strong> is not retained beyond what the App needs for the features above; values such as the channel name are read once at connection time and stored locally.</li>
+  </ul>
+  <p>To delete everything, remove the App's data folder, or revoke access on the <a href="https://security.google.com/settings/security/permissions" rel="noopener">Google security settings page</a> and then delete <code>data/youtube_token.json</code>. Deletion is immediate because the data never leaves that computer.</p>
+
+  <h2>7. Sharing and third parties</h2>
+  <p>We do not sell, rent or trade personal data, and we do not share it with any third party. The only external service the App communicates with is Google:</p>
+  <ul>
+    <li><strong>Google LLC / YouTube</strong> — the OAuth endpoints used to sign in, and the YouTube Data API used to upload the video you selected.</li>
+    <li><strong>Content sources you configure</strong> — public recitation audio, translation and image sources are fetched read-only and no personal data is sent to them.</li>
+  </ul>
+  <p>There are no analytics providers, advertising networks, data brokers, or cloud storage providers involved. Data disclosed to authorities only occurs where required by law.</p>
+
+  <h2>8. Security</h2>
+  <p>All communication with Google is over HTTPS/TLS. The App requests the narrowest scope that can perform its function (upload only), so it cannot read your private YouTube data, delete your videos, or touch other channels. Credential files are stored on the local disk under your operating-system account permissions.</p>
+  <p>Because the App runs locally, the security of the stored tokens depends on the security of that computer. Keep your operating-system account protected and do not share the <code>data</code> folder. If you believe your credentials were exposed, revoke access on the Google security settings page and reconnect.</p>
+
+  <h2>9. Your rights</h2>
+  <p>You can access, correct, export or delete all data the App holds, because it is in a folder on your own computer. To revoke the App's access to your Google Account, use the <a href="https://security.google.com/settings/security/permissions" rel="noopener">Google security settings page</a>. For any request or question, email <a href="mailto:mo1710ali@gmail.com">mo1710ali@gmail.com</a>; we respond within 30 days.</p>
+
+  <h2>10. International transfers</h2>
+  <p>Data stays on the operator's computer. The only transfer outside that computer is to Google's API endpoints, which are governed by the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+
+  <h2>11. Children</h2>
+  <p>The App and the videos it produces are <strong>not made for kids</strong> and are not directed to children. Uploads are published with YouTube's audience setting set to not made for kids (<code>selfDeclaredMadeForKids: false</code>).</p>
+  <p>The App is an authoring tool that requires a Google Account and YouTube API access; it is intended for use only by the adult operator. It is not offered to children, and we do not knowingly collect any data from children.</p>
+
+  <h2>12. Changes to this policy</h2>
+  <p>We may update this policy to reflect changes to the App or to legal requirements. The "Last updated" date at the top will change, and material changes will be noted on the App's home page. Continued use after an update means you accept the revised policy.</p>
+
+  <h2>13. Contact</h2>
+  <p>Questions about this policy or your data: <a href="mailto:mo1710ali@gmail.com">mo1710ali@gmail.com</a></p>
+  <p>Mohamed Ali<br>Quran Shortz</p>
+</main>
+<footer>
+  <a href="./index.html">Quran Shortz</a> &middot; <a href="./terms.html">Terms of Service</a> &middot; <a href="./privacy.html">Privacy Policy</a>
+</footer>
+</body>
+</html>
